@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "The Useless Invention Pitch Tank"](https://make.
 
 One line, 200 characters or fewer, selling a completely useless everyday invention — a Bluetooth toaster that toasts your bread from the couch, then delivers it late and cold:
 
-> Investors, meet the Bluetooth Toaster: it toasts your bread from your couch, then delivers it three minutes late and stone cold. Yours for just $299.
+> Investors, meet the Bluetooth Toaster: it toasts your bread from your couch, then delivers it three days late and stone cold. Yours for just $299.
 
-`main.ts` writes that single line (149 characters, inside the 200-character cap) to `/output/entry.txt`.
+`main.ts` writes that single line (146 characters, inside the 200-character cap) to `/output/entry.txt`.
 
 ## Run it
 
